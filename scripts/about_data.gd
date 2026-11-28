@@ -66,7 +66,7 @@ const TEAM := [
 		"roles": ["Lead Programmer"],
 		"logo": "res://assets/sprites/about/badutzy.png",
 		"accent": "ff4a5a",
-		"url": "https://badutzy.vercel.app/",
+		"url": "https://rizkymp.my.id/",
 	},
 	{
 		"name": "SwimmingFox",
@@ -89,7 +89,7 @@ const TEAM := [
 const TECH_HEADING := "TECHNICAL INFO"
 ## [label, value]
 const TECH_INFO := [
-	["VERSION", "3.6.0"],
+	["VERSION", "3.6.1"],
 	["PLATFORM", "Windows"],
 	["ENGINE", "Godot Engine 4.7"],
 	["RELEASE DATE", "Oktober 2026"],
